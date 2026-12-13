@@ -1,0 +1,10 @@
+# Never commit secrets
+*.pem
+*.ppk
+*.key
+*.rdp
+
+# Local server data (not part of this documentation repo)
+world/
+logs/
+*.jar
